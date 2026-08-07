@@ -32,12 +32,11 @@
             font-family: 'Montserrat', sans-serif;
         }
 
-        body {
-            background-color: var(--bg-nude);
-            color: var(--text-dark);
-            line-height: 1.6;
-        }
-
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden; /* Corta qualquer elemento rebelde que passe da borda */
+}
         h1, h2, h3, .logo-text {
             font-family: 'Cinzel', serif;
         }
@@ -174,21 +173,24 @@ header {
     position: relative;
 }
 
-/* CORREÇÃO DA LOGO PARA NÃO OCUPAR A TELA TODA */
+/* LOGO - CORRIGIDA PARA CELULAR */
 .logo {
     display: flex;
     align-items: center;
     gap: 10px;
     text-decoration: none;
-    max-width: 80%; /* Impede que a logo tome 100% da largura */
+    max-width: calc(100% - 50px); /* Garante espaço para o botão hambúrguer */
+    min-width: 0; /* Previne overflow no flexbox */
 }
 
 .logo h1 {
-    font-size: 1rem;
+    font-size: 0.95rem; /* Ajustado levemente para não estourar */
     color: #3d271d;
     margin: 0;
     font-weight: bold;
     white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Se o texto for longo demais, põe '...' sem quebrar o layout */
 }
 
 .logo span {
@@ -229,6 +231,7 @@ nav a:hover {
     cursor: pointer;
     position: relative;
     padding: 0;
+    flex-shrink: 0; /* Impede o botão de esmagar */
     z-index: 10001;
 }
 
@@ -262,27 +265,28 @@ nav a:hover {
 }
 
 /* RESPONSIVO (CELULAR / TABLET) */
-/* RESPONSIVO COM CORES CLARAS E ELEGANTES */
 @media (max-width: 768px) {
     .menu-toggle {
         display: block !important;
     }
 
+    /* ESCONDE O MENU NO DESKTOP E EXIBE VIA JS */
     nav {
         position: absolute;
         top: 100%;
         left: 0;
         width: 100%;
-        background-color: #ffffff; /* Fundo Branco para leitura perfeita */
+        background-color: #ffffff;
         box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-        border-bottom: 3px solid #b8860b; /* Borda Dourada no fim do menu */
+        border-bottom: 3px solid #b8860b;
         max-height: 0;
         overflow: hidden;
         transition: max-height 0.35s ease-in-out;
+        z-index: 10000;
     }
 
     nav.active {
-        max-height: 350px;
+        max-height: 400px; /* Aumentado um pouco para caber todos os links confortavelmente */
     }
 
     nav ul {
@@ -293,22 +297,22 @@ nav a:hover {
     }
 
     nav li {
-        border-top: 1px solid #f2e9e1; /* Divisória suave */
+        border-top: 1px solid #f2e9e1;
     }
 
     nav a {
         display: block;
-        padding: 16px;
+        padding: 14px 16px;
         text-align: center;
-        color: #3d271d !important; /* Texto Marrom bem legível */
-        font-size: 16px;
+        color: #3d271d !important;
+        font-size: 15px;
         font-weight: 700;
         transition: background 0.3s, color 0.3s;
     }
 
     nav a:hover, nav a:active {
-        background-color: #fcf8f2; /* Destaque suave ao tocar */
-        color: #b8860b !important; /* Dourado ao passar o dedo */
+        background-color: #fcf8f2;
+        color: #b8860b !important;
     }
 }
 /* Espaço do header */
