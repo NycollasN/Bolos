@@ -1149,6 +1149,41 @@ footer {
 
 
 
+/* categorias*/
+
+/* Estilo Dourado Elegante e de Alta Legibilidade */
+.category-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    user-select: none;
+    
+    /* Gradiente em Tons de Ouro Escuro/Champagne Escuro */
+    background: linear-gradient(135deg, #8a6d29, #b8860b, #996515, #8a6d29);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+    /* Sombra mais forte para destacar o texto em fundos claros */
+    filter: drop-shadow(0px 1px 1px rgba(0, 0, 0, 0.2));
+    
+    /* Linha Dourada Escura */
+    border-bottom: 2px solid;
+    border-image: linear-gradient(to right, #b8860b, #996515, transparent) 1;
+}
+
+/* Cor da seta acompanhando o tom mais escuro */
+.arrow-icon {
+    color: #996515;
+    transition: transform 0.3s ease;
+    font-size: 1.4rem;
+}
     </style>
 
 
@@ -1190,70 +1225,105 @@ footer {
     </div>
 </header>
 
-    <!-- CARROSEL HORIZONTAL DE DESTAQUES -->
-    <section class="hero-section">
-        <div class="hero-title">
-            <h2>Destaques do Ateliê</h2>
-            <p>Conheça nossos bolos artesanais mais desejados</p>
-        </div>
+   <!-- CARROSEL HORIZONTAL DE DESTAQUES -->
+<section class="hero-section">
+    <div class="hero-title">
+        <h2>Destaques do Ateliê</h2>
+        <p>Conheça nossos bolos artesanais mais desejados</p>
+    </div>
 
-        <div class="hero-carousel">
-            <div class="carousel-container">
-                <div class="carousel-track" id="carouselTrack">
-                    
-                    <!-- Slide 1 -->
-                    <div class="carousel-slide">
-    <div class="carousel-card">
-        <img src="logo.jpeg" alt="Bolo Coração">
-        <div class="carousel-card-info">
-            <h3>Sua Vida Mais Doce</h3>
-            <p>Temos os melhores bolos para transformar qualquer momento em uma celebração inesquecível! Trabalhamos com uma grande variedade de sabores e decorações exclusivas. Venha conferir nossas opções e encomende o seu!</p>
-            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20bolos%20e%20encomendar%20o%20meu." target="_blank" class="btn-whatsapp">
-                <i class="fab fa-whatsapp"></i> Conversar com a empresa
-            </a>
-        </div>
-    </div>
-</div>
-                    <!-- Slide 2 -->
-              <div class="carousel-slide">
-    <div class="carousel-card">
-        <img src="ggg.png" alt="Bolo de noiva florzinha">
-        <div class="carousel-card-info">
-            <h3>Bolos exclusivos para você</h3>
-            <p>Festas, Casamento e comemorações é a nossa especialidade</p>
-            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20os%20bolos%20exclusivos%20para%20festas%20e%20casamentos." target="_blank" class="btn-whatsapp">
-                <i class="fab fa-whatsapp"></i> Conversar com a empresa
-            </a>
-        </div>
-    </div>
-</div>
-             <!-- Slide 3 -->
-<div class="carousel-slide">
-    <div class="carousel-card">
-        <img src="sinha.png" alt="Bolo noiva Dia da mulher">
-        <div class="carousel-card-info">
-            <h3>Melhores preços é aqui!!</h3>
-            <p>Preços acessíveis e produtos de qualidade, venha conferir!</p>
-            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20com%20pre%C3%A7os%20acess%C3%ADveis." target="_blank" class="btn-whatsapp">
-                <i class="fab fa-whatsapp"></i> Conversar com a empresa
-            </a>
-        </div>
-    </div>
-</div>
+    <div class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-track" id="carouselTrack">
+                
+                <!-- Slide 1 -->
+                <div class="carousel-slide">
+                    <div class="carousel-card">
+                        <img src="logo.jpeg" alt="Bolo Coração">
+                        <div class="carousel-card-info">
+                            <h3>Sua Vida Mais Doce</h3>
+                            <p>Temos os melhores bolos para transformar qualquer momento em uma celebração inesquecível! Trabalhamos com uma grande variedade de sabores e decorações exclusivas. Venha conferir nossas opções e encomende o seu!</p>
+                            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20bolos%20e%20encomendar%20o%20meu." target="_blank" class="btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-                    <!-- Slide 4 -->
-                  <div class="carousel-slide">
-    <div class="carousel-card">
-        <img src="flores c.png" alt="Bolo ABC">
-        <div class="carousel-card-info">
-            <h3>Flores comestíveis e artificiais</h3>
-            <p>Melhor decoração para sua festa</p>
-            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20decora%C3%A7%C3%B5es%20com%20flores%20comest%C3%ADveis%20e%20artificiais." target="_blank" class="btn-whatsapp">
-                <i class="fab fa-whatsapp"></i> Conversar com a empresa
-            </a>
+                <!-- Slide 2 -->
+                <div class="carousel-slide">
+                    <div class="carousel-card">
+                        <img src="ggg.png" alt="Bolo de noiva florzinha">
+                        <div class="carousel-card-info">
+                            <h3>Bolos exclusivos para você</h3>
+                            <p>Festas, Casamento e comemorações é a nossa especialidade</p>
+                            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20os%20bolos%20exclusivos%20para%20festas%20e%20casamentos." target="_blank" class="btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-slide">
+                    <div class="carousel-card">
+                        <img src="sinha.png" alt="Bolo noiva Dia da mulher">
+                        <div class="carousel-card-info">
+                            <h3>Melhores preços é aqui!!</h3>
+                            <p>Preços acessíveis e produtos de qualidade, venha conferir!</p>
+                            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20com%20pre%C3%A7os%20acess%C3%ADveis." target="_blank" class="btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="carousel-slide">
+                    <div class="carousel-card">
+                        <img src="flores c.png" alt="Bolo ABC">
+                        <div class="carousel-card-info">
+                            <h3>Flores comestíveis e artificiais</h3>
+                            <p>Melhor decoração para sua festa</p>
+                            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20decora%C3%A7%C3%B5es%20com%20flores%20comest%C3%ADveis%20e%20artificiais." target="_blank" class="btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5 (NOVO: Promoção Bolo de Noiva 1kg) -->
+                <div class="carousel-slide">
+                    <div class="carousel-card">
+                        <img src="noivap.png" alt="Promoção Bolo de Noiva">
+                        <div class="carousel-card-info">
+                            <h3>Bolo de Noiva (1kg) - R$ 70,00</h3>
+                            <p>Promoção imperdível! O clássico Bolo de Noiva tradicional de 1kg por apenas R$ 70,00. Sabor autêntico e qualidade inigualável.</p>
+                            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20o%20Bolo%20de%20Noiva%20de%201kg%20na%20promo%C3%A7%C3%A3o%20por%20R$%2070,00." target="_blank" class="btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6 (NOVO: Promoção 3 Tortas) -->
+                <div class="carousel-slide">
+                    <div class="carousel-card">
+                        <img src="tortap.png" alt="Promoção de Tortas 3 por 2">
+                        <div class="carousel-card-info">
+                            <h3>Promoção 3 Tortas: A 3ª é GRÁTIS!</h3>
+                            <p>Válido em Setembro e Outubro! Compre 3 tortas de R$ 80,00 cada e a terceira sai de graça! Sabores: Maracujá, Chocolate e Morango.</p>
+                            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20de%20Setembro/Outubro%20das%20tortas%20(Compre%203%20e%20a%203%C2%AA%20sai%20gr%C3%A1tis)." target="_blank" class="btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
         </div>
     </div>
-</div>
+</section> 
                 <!-- Botões de Navegação -->
                 <button class="carousel-btn prev" id="prevBtn" aria-label="Anterior">&#10094;</button>
                 <button class="carousel-btn next" id="nextBtn" aria-label="Próximo">&#10095;</button>
@@ -1270,380 +1340,504 @@ footer {
     </section>
 
     <!-- CATÁLOGO DE BOLOS -->
-  <main class="container" id="catalogo">
+<main class="container" id="catalogo">
     <h2 class="section-title">Nosso Catálogo</h2>
-    
+
+    <!-- CATEGORIA 1: BOLO DE NOIVA -->
+    <details class="catalog-category">
+        <summary class="category-title">
+            <span>Bolo de Noiva</span>
+            <i class="fas fa-chevron-down arrow-icon"></i>
+        </summary>
+        <div class="catalog-grid">
+            
+            <div class="cake-card">
+                <img src="buke.jpeg" alt="Bolo Buquê" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Buquê</h3>
+                    <p class="cake-desc">Bolo de noiva. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 200,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo Buquê', 'R$ 200,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="vaso.jpg" alt="Bolo de noiva vaso" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva Vaso</h3>
+                    <p class="cake-desc">Bolo decorado em formato de vaso com acabamento elegante. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 160,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de Noiva Vaso', 'R$ 160,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="d.jpeg" alt="Bolo Noiva Dia da Mulher" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Noiva – Dia da Mulher</h3>
+                    <p class="cake-desc">Bolo de noiva com acabamento em pasta americana. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 120,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo Noiva – Dia da Mulher', 'R$ 120,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="bff.jpg" alt="Bolo de noiva florzinha" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva Florzinha</h3>
+                    <p class="cake-desc">Embalagem e decoração por fora do valor. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 120,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva florzinha', 'R$ 120,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="WhatsApp Image 2026-08-05 at 23.53.04.jpeg" alt="Bolo de Noiva 2kg" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva (2kg)</h3>
+                    <p class="cake-desc">2kg sem embalagem. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 160,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (2kg)', 'R$ 160,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="dodo.jpeg" alt="Bolo de noiva tradicional" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva Tradicional</h3>
+                    <p class="cake-desc">Todo comestível. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 120,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva', 'R$ 120,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="mm.jpeg" alt="Bolo de noiva girassol" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva Girassol</h3>
+                    <p class="cake-desc">Topo de bolo e flores comestíveis é adicional. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 120,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva girassol', 'R$ 120,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="oo.jpeg" alt="Bolo de noiva 3.5kg" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva (3,5kg)</h3>
+                    <p class="cake-desc">3,500kg, Rende até 18 fatias. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 350,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (3,5kg)', 'R$ 350,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="ave.jpeg" alt="Bolo de noiva 1kg" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva (1kg)</h3>
+                    <p class="cake-desc">1kg. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 100,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (1kg)', 'R$ 100,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="boo.jpeg" alt="Bolo de noiva orquídea" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva Orquídea</h3>
+                    <p class="cake-desc">Perfeito para curtir com a família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 200,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva orquídea', 'R$ 200,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </details>
+
+    <!-- CATEGORIA 2: TORTAS -->
+    <details class="catalog-category">
+        <summary class="category-title">
+            <span>Tortas</span>
+            <i class="fas fa-chevron-down arrow-icon"></i>
+        </summary>
+        <div class="catalog-grid">
+            
+            <div class="cake-card">
+                <img src="boc.jpeg" alt="Torta Chantilly 500g" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Torta Chantilly (500g)</h3>
+                    <p class="cake-desc">Acabamento perfeito para você. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 60,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Torta Chantilly 500g', 'R$ 60,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="7.jpeg" alt="Torta no Chantilly" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Torta no Chantilly</h3>
+                    <p class="cake-desc">Esse é um bolo de qualidade, para comemorar junto com a família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 80,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Torta no chantilly', 'R$ 80,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="ccerveja.jpeg" alt="Torta Chantilly 1kg" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Torta Chantilly (1kg)</h3>
+                    <p class="cake-desc">Perfeito para curtir com a família, 1kg. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 80,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Torta chantilly (1kg)', 'R$ 80,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </details>
+
+    <!-- CATEGORIA 3: BOLO INFANTIL -->
+    <details class="catalog-category">
+        <summary class="category-title">
+            <span>Bolo Infantil</span>
+            <i class="fas fa-chevron-down arrow-icon"></i>
+        </summary>
+        <div class="catalog-grid">
+            
+            <div class="cake-card">
+                <img src="pp.jpeg" alt="Bolo Sonic 500g" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Chantilly Sonic (500g)</h3>
+                    <p class="cake-desc">Com papel de arroz temático (Sonic) em caixa presente. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 80,00/ kg</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo chantilly 500g (Sonic)', 'R$ 80,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="abcdefg.jpeg" alt="Bolo ABC" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo ABC / Mesversário</h3>
+                    <p class="cake-desc">Perfeito para comemorar o mesversário do seu filho, com pasta americana 800g. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 120,00/kg</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo ABC', 'R$ 120,00/kg')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="doce.jpg" alt="Bolo Chá Revelação" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Chantilly Chá Revelação</h3>
+                    <p class="cake-desc">Caixa de presente adicional. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 80,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo chantilly Chá Revelação', 'R$ 80,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </details>
+
+    <!-- CATEGORIA 4: BOLO PERSONALIZADO -->
+    <details class="catalog-category">
+        <summary class="category-title">
+            <span>Bolo Personalizado</span>
+            <i class="fas fa-chevron-down arrow-icon"></i>
+        </summary>
+        <div class="catalog-grid">
+            
+            <div class="cake-card">
+                <img src="floral.jpeg" alt="Bolo Floral" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Floral</h3>
+                    <p class="cake-desc">Bolo floral elegante e sofisticado. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 200,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo floral', 'R$ 200,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="mini flor.jpg" alt="Bolo Mini Flor" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Mini Flor</h3>
+                    <p class="cake-desc">Bolo artesanal com mini flores delicadas. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 120,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo mini flor', 'R$ 120,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="São oão.jpeg" alt="Bolo Chatininho São João" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Chantininho São João</h3>
+                    <p class="cake-desc">Tem dois kg e cada um sai por 80 R$ , valor dos dois endereços feitos a mão 40 R$. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 80,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo chatininho São João', 'R$ 80,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="ide.f.jpeg" alt="Bolo de Noiva Vermelha" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva Vermelha</h3>
+                    <p class="cake-desc">Bolo perfeito para você estar degustando. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 250,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva vermelha', 'R$ 250,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="uu.jpeg" alt="Bolo Náutico" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Náutico</h3>
+                    <p class="cake-desc">Comemore o amor pelo Náutico com muito sabor e estilo! Nosso Bolo Temático Náutico é feito sob medida para os torcedores mais apaixonados. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 140,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo Náutico', 'R$ 140,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="nn.jpeg" alt="Bolo Dia dos Pais" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo Dia dos Pais</h3>
+                    <p class="cake-desc">Dia dos pais e toda família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 50,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo dia dos pais', 'R$ 50,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="vv.jpeg" alt="Bolo Chantininho Laço" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Chantininho Laço</h3>
+                    <p class="cake-desc">2 kilos 160,00 + 40,00 dos adicionais laços e miçangas. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 200,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de chantininho Laço', 'R$ 200,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="azul.jpeg" alt="Bolo Fundo do Mar" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Bolo de Noiva Fundo do Mar</h3>
+                    <p class="cake-desc">O melhor para você. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 140,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Bolo de noiva fundo do mar', 'R$ 140,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </details>
+
+    <!-- CATEGORIA 5: FATIAS DE BOLO -->
+    <details class="catalog-category">
+        <summary class="category-title">
+            <span>Fatias de Bolo</span>
+            <i class="fas fa-chevron-down arrow-icon"></i>
+        </summary>
+        <div class="catalog-grid">
+            
+            <div class="cake-card">
+                <img src="fatia1.jpeg" alt="Fatia Bolo de Noiva" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Fatia Bolo de Noiva</h3>
+                    <p class="cake-desc">Deliciosa fatia de bolo de noiva tradicional.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 20,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Fatia Bolo de Noiva', 'R$ 20,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="fatia2.jpeg" alt="Fatia Brigadeiro com Ninho" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Fatia Brigadeiro com Ninho</h3>
+                    <p class="cake-desc">200g, fatia de bolo recheada com brigadeiro e ninho.</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 18,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Fatia Brigadeiro com Ninho', 'R$ 18,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cake-card">
+                <img src="fatia3.jpeg" alt="Fatia Sensação com Maracujá" class="cake-img">
+                <div class="cake-info">
+                    <h3 class="cake-title">Fatia Sensação com Maracujá</h3>
+                    <p class="cake-desc">Sabor marcante de sensação com maracujá. <br><strong>Promoção:</strong> Leve 2 por R$ 16,00 cada!</p>
+                    <div class="cake-bottom">
+                        <span class="cake-price">R$ 18,00</span>
+                        <a href="#" onclick="comprarBolo(event, 'Fatia Sensação com Maracujá', 'R$ 18,00')" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Comprar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </details>
+
+    <!-- CATEGORIA 6: MINI BOLO & CENTRO DE MESA -->
+    <details class="catalog-category">
+    <summary class="category-title">
+        <span>Mini Bolo & Centro de Mesa</span>
+        <i class="fas fa-chevron-down arrow-icon"></i>
+    </summary>
     <div class="catalog-grid">
         
-        <!-- Item 1 -->
+        <!-- Item 1: Centro de Mesa -->
         <div class="cake-card">
-            <img src="buke.jpeg" alt="Bolo Coração" class="cake-img">
+            <img src="ooooo.jpg" alt="Centro de Mesa" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">bolo buquê</h3>
-                <p class="cake-desc">Bolo de noiva. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                <h3 class="cake-title">Centro de Mesa</h3>
+                <p class="cake-desc">Fazemos de acordo com o seu tema.<br><strong>Obs:</strong> Pedidos a partir de 10 unidades.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 200,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'bolo buquê', 'R$ 200,00')" class="btn-whatsapp">
+                    <span class="cake-price">Consulte valor</span>
+                    <a href="#" onclick="comprarBolo(event, 'Centro de Mesa', 'Sob consulta')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
             </div>
         </div>
 
-        <!-- Item 2 -->
+        <!-- Item 2: Bolo Chantilly Chá Revelação -->
         <div class="cake-card">
-            <img src="floral.jpeg" alt="Bolo de noiva florzinha" class="cake-img">
+            <img src="doce.jpg" alt="Bolo Chantilly Chá Revelação" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo floral</h3>
-                <p class="cake-desc">Bolo floral elegante e sofisticado. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 200,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo floral', 'R$ 200,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 3 -->
-        <div class="cake-card">
-            <img src="vaso.jpg" alt="Bolo noiva Dia da mulher" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo vazo</h3>
-                <p class="cake-desc">Bolo decorado em formato de vaso com acabamento elegante. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 160,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo vazo', 'R$ 160,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 4 -->
-        <div class="cake-card">
-            <img src="d.jpeg" alt="Bolo ABC" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo Noiva – Dia da Mulher</h3>
-                <p class="cake-desc">Bolo de noiva com acabamento em pasta americana. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo Noiva – Dia da Mulher', 'R$ 120,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 5 -->
-        <div class="cake-card">
-            <img src="boc.jpeg" alt="Bolo de noiva orquídea" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo chantilly 500g</h3>
-                <p class="cake-desc">Acabamento perfeito para você. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                <h3 class="cake-title">Bolo Chantilly Chá Revelação (500g)</h3>
+                <p class="cake-desc">Fazemos de acordo com o seu tema.<br><strong>Adicional:</strong> Caixa de presente.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo chantilly 500g', 'R$ 80,00')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo Chantilly Chá Revelação 500g', 'R$ 80,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
             </div>
         </div>
 
-        <!-- Item 6 -->
+        <!-- Item 3: Bolo Chantilly Temático -->
         <div class="cake-card">
-            <img src="mini flor.jpg" alt="Bolo buquê" class="cake-img">
+            <img src="boc.jpeg" alt="Bolo Chantilly" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo mini flor</h3>
-                <p class="cake-desc">Bolo artesanal com mini flores delicadas. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                <h3 class="cake-title">Bolo Chantilly (500g)</h3>
+                <p class="cake-desc">Fazemos de acordo com o seu tema.<br><strong>Adicional:</strong> Caixa para presente.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo mini flor', 'R$ 120,00')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 60,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo Chantilly 500g', 'R$ 60,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
             </div>
         </div>
 
-        <!-- Item 7 -->
+        <!-- Item 4: Mini Bolo Presenteável -->
         <div class="cake-card">
-            <img src="São oão.jpeg" alt="Bolo de noiva perolado" class="cake-img">
+            <img src="jr.jpg" alt="Mini Bolo Presenteável" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo chatininho São João</h3>
-                <p class="cake-desc">Tem dois kg e cada um sai por 80 R$ , valor dos dois endereços feitos a mão 40 R$. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
+                <h3 class="cake-title">Mini Bolo Presenteável</h3>
+                <p class="cake-desc">Ideal para lembrancinha ou mimo individual. Fazemos de acordo com o seu tema.<br><strong>Adicional:</strong> Embalagem especial e laço.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo chatininho São João', 'R$ 80,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 8 -->
-        <div class="cake-card">
-            <img src="ide.f.jpeg" alt="Bolo de noiva Minnie" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva vermelha</h3>
-                <p class="cake-desc">Bolo perfeito para você estar degustando. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 250,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva vermelha', 'R$ 250,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 9 -->
-        <div class="cake-card">
-            <img src="uu.jpeg" alt="Bolo Náutico" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo Náutico</h3>
-                <p class="cake-desc">Comemore o amor pelo Náutico com muito sabor e estilo! Nosso Bolo Temático Náutico é feito sob medida para os torcedores mais apaixonados. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 140,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo Náutico', 'R$ 140,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 10 -->
-        <div class="cake-card">
-            <img src="pp.jpeg" alt="Bolo chantilly 500g" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo chantilly 500g</h3>
-                <p class="cake-desc">Com papel de arroz temático (Sonic) em caixa presente. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo chantilly 500g (Sonic)', 'R$ 80,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 11 -->
-        <div class="cake-card">
-            <img src="abcdefg.jpeg" alt="Bolo no chantilly" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo ABC</h3>
-                <p class="cake-desc">Perfeito para comemorar o mesversário do seu filho, com pasta americana 800g. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 120,00/kg</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo ABC', 'R$ 120,00/kg')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 12 -->
-        <div class="cake-card">
-            <img src="bff.jpg" alt="Bento Cake" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva florzinha</h3>
-                <p class="cake-desc">Embalagem e decoração por fora do valor. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva florzinha', 'R$ 120,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 13 -->
-        <div class="cake-card">
-            <img src="WhatsApp Image 2026-08-05 at 23.53.04.jpeg" alt="Bolo Chantininho Dourado" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva</h3>
-                <p class="cake-desc">2kg sem embalagem. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 160,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (2kg)', 'R$ 160,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 14 -->
-        <div class="cake-card">
-            <img src="nn.jpeg" alt="Torta Vulcão" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo dia dos pais</h3>
-                <p class="cake-desc">Dia dos pais e toda família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 50,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo dia dos pais', 'R$ 50,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 15 -->
-        <div class="cake-card">
-            <img src="vv.jpeg" alt="Caixa Doces Finos" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de chantininho Laço</h3>
-                <p class="cake-desc">2 kilos 160,00 + 40,00 dos adicionais laços e miçangas. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 200,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de chantininho Laço', 'R$ 200,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 16 -->
-        <div class="cake-card">
-            <img src="dodo.jpeg" alt="Bolo Tradicional Rendado" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva</h3>
-                <p class="cake-desc">Todo comestível. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva', 'R$ 120,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 17 -->
-        <div class="cake-card">
-            <img src="ttt.jpeg" alt="Mini Bolo Lembrancinha" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Mini Bolo Lembrancinha</h3>
-                <p class="cake-desc">Um toque de doçura e sofisticação para o seu grande dia. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">Sob Consulta</span>
-                    <a href="#" onclick="comprarBolo(event, 'Mini Bolo Lembrancinha', 'Sob Consulta')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 18 -->
-        <div class="cake-card">
-            <img src="mm.jpeg" alt="Kit Festa Petit" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva girassol</h3>
-                <p class="cake-desc">Topo de bolo e flores comestíveis é adicional. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva girassol', 'R$ 120,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 19 -->
-        <div class="cake-card">
-            <img src="oo.jpeg" alt="Bolo Casamento 3 Andares" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva</h3>
-                <p class="cake-desc">3,500kg, Rende até 18 fatias. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 350,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (3,5kg)', 'R$ 350,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 20 -->
-        <div class="cake-card">
-            <img src="azul.jpeg" alt="Caixa de Macarons" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva fundo do mar</h3>
-                <p class="cake-desc">O melhor para você. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 140,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva fundo do mar', 'R$ 140,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 21 -->
-        <div class="cake-card">
-            <img src="ave.jpeg" alt="Bolo Red Velvet" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva</h3>
-                <p class="cake-desc">1kg. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 100,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (1kg)', 'R$ 100,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 22 -->
-        <div class="cake-card">
-            <img src="7.jpeg" alt="Bolo Floresta Encantada" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo no chantilly</h3>
-                <p class="cake-desc">Esse é um bolo de qualidade, para comemorar junto com a família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo no chantilly', 'R$ 80,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 23 -->
-        <div class="cake-card">
-            <img src="ccerveja.jpeg" alt="Caixa Presente Luxo" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo chantilly</h3>
-                <p class="cake-desc">Perfeito para curtir com a família, 1kg. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo chantilly (1kg)', 'R$ 80,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 24 -->
-        <div class="cake-card">
-            <img src="doce.jpg" alt="Bolo Mesversário" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo chantilly Chá Revelação</h3>
-                <p class="cake-desc">Caixa de presente adicional. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo chantilly Chá Revelação', 'R$ 80,00')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Item 25 -->
-        <div class="cake-card">
-            <img src="boo.jpeg" alt="Bem-Casados (Pacote com 10)" class="cake-img">
-            <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva orquídea</h3>
-                <p class="cake-desc">Perfeito para curtir com a família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
-                <div class="cake-bottom">
-                    <span class="cake-price">R$ 200,00</span>
-                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva orquídea', 'R$ 200,00')" class="btn-whatsapp">
+                    <span class="cake-price">Consulte valor</span>
+                    <a href="#" onclick="comprarBolo(event, 'Mini Bolo Presenteável', 'Sob consulta')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1651,9 +1845,8 @@ footer {
         </div>
 
     </div>
+</details>
 </main>
-
-
 
 
 
@@ -1703,11 +1896,22 @@ footer {
                     <li><i class="fas fa-heart"></i> Excelente para grandes celebrações e eventos</li>
                 </ul>
             </div>
+
+            <!-- Tamanho GG (Card 100% Clicável) -->
+            <div class="tamanho-card" onclick="irParaWhatsapp('Super Grande (GG)', '50 a 100+ fatias - 7,0kg a 15,0kg+')">
+                <div class="tamanho-badge">GG</div>
+                <h3 class="tamanho-nome">Bolo Três Andares</h3>
+                <span class="tamanho-peso">Aprox. 7,0 kg a 15,0 kg+</span>
+                
+                <ul class="tamanho-detalhes">
+                    <li><i class="fas fa-users"></i> Rende de <strong>50 a 100+ fatias</strong></li>
+                    <li><i class="fas fa-birthday-cake"></i> Bolo de 3 Andares</li>
+                    <li><i class="fas fa-heart"></i> Perfeito para casamentos, formaturas e mega eventos</li>
+                </ul>
+            </div>
         </div>
     </div>
 </section>
-
-
 
 <section class="sabores-section" id="sabores">
     <div class="container">
@@ -1822,7 +2026,7 @@ footer {
             <div class="info-box">
                 <h3><i class="fas fa-map-marker-alt"></i> Onde Estamos</h3>
                 <p><strong>Ateliê Neidinha - Bolos Finos</strong></p>
-                <p>Rua Frei Manuel Calado, 376</p>
+                <p>Rua Frei Manuel Calado, 383</p>
                 <p>Areias, Recife - PE</p>
                 <p>CEP: 50870-050, Brasil</p>
             </div>
@@ -1848,7 +2052,7 @@ footer {
                 <span>ATELIÊ NEIDINHA • BOLOS FINOS</span>
             </a>
             <p class="address">
-                Rua Frei Manuel Calado, 376<br>
+                Rua Frei Manuel Calado, 383<br>
                 Areias, Recife - PE<br>
                 CEP: 50870-050, Brasil
             </p>
@@ -1984,7 +2188,7 @@ const nextBtn = document.getElementById('nextBtn');
 const prevBtn = document.getElementById('prevBtn');
 
 let currentIndex = 0;
-const totalSlides = 4;
+const totalSlides = 6; // Atualizado para 6 slides (os 4 anteriores + os 2 novos)
 
 function updateCarousel() {
     if (!track) return;
