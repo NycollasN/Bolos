@@ -37,6 +37,9 @@
 }
 
 /* 1. RESET GLOBAL CONTRA SCROLL LATERAL */
+/* ==========================================================================
+   1. RESET GLOBAL & PREVENÇÃO DE SCROLL LATERAL
+   ========================================================================== */
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -53,21 +56,17 @@ h1, h2, h3, .logo-text {
     font-family: 'Cinzel', serif;
 }
 
-/* 2. HEADER FIXO INDESTRUTÍVEL */
+/* ==========================================================================
+   2. HEADER FIXO NO TOPO
+   ========================================================================== */
 header {
     background-color: #ffffff !important;
     width: 100% !important;
     position: fixed !important;
     top: 0 !important;
     left: 0 !important;
-    z-index: 999999 !important; /* Valor alto para ficar acima de qualquer carrossel/imagem */
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-}
-
-/* Espaçamento automático para a primeira seção não ficar debaixo do header fixo */
-body > section:first-of-type,
-body > main:first-of-type {
-    margin-top: 70px !important;
+    z-index: 999999 !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
 }
 
 .nav-container {
@@ -80,13 +79,22 @@ body > main:first-of-type {
     position: relative;
 }
 
-/* 3. LOGO (CORRIGIDA E SEM ESTOURAR O CELULAR) */
+/* ==========================================================================
+   3. CORREÇÃO DE EMPURRÃO DA PRIMEIRA SEÇÃO (.HERO-SECTION)
+   ========================================================================== */
+.hero-section {
+    margin-top: 85px !important; /* Empurra o conteúdo para não cobrir o título */
+}
+
+/* ==========================================================================
+   4. LOGO & MONOGRAMA
+   ========================================================================== */
 .logo {
     display: flex;
     align-items: center;
     gap: 10px;
     text-decoration: none !important;
-    max-width: calc(100% - 45px);
+    max-width: calc(100% - 45px); /* Reserva espaço para o botão hambúrguer */
     min-width: 0;
 }
 
@@ -96,7 +104,7 @@ body > main:first-of-type {
     border: 2px solid #b8860b;
     font-family: 'Playfair Display', serif, sans-serif;
     font-weight: 800;
-    font-size: 1.3rem;
+    font-size: 1.4rem;
     padding: 4px 8px;
     letter-spacing: 1px;
     line-height: 1;
@@ -134,7 +142,9 @@ body > main:first-of-type {
     display: block;
 }
 
-/* 4. MENU DESKTOP */
+/* ==========================================================================
+   5. NAVEGAÇÃO DESKTOP
+   ========================================================================== */
 nav ul {
     display: flex;
     list-style: none;
@@ -155,7 +165,9 @@ nav a:hover {
     color: #b8860b;
 }
 
-/* 5. BOTÃO HAMBÚRGUER */
+/* ==========================================================================
+   6. BOTÃO HAMBÚRGUER
+   ========================================================================== */
 .menu-toggle {
     display: none;
     width: 36px;
@@ -183,7 +195,7 @@ nav a:hover {
 .menu-toggle .bar:nth-child(2) { top: 16px; }
 .menu-toggle .bar:nth-child(3) { top: 23px; }
 
-/* ANIMAÇÃO DO 'X' */
+/* Animação do botão 'X' */
 .menu-toggle.active .bar:nth-child(1) {
     transform: rotate(45deg);
     top: 16px;
@@ -198,8 +210,15 @@ nav a:hover {
     top: 16px;
 }
 
-/* 6. RESPONSIVO (MOBILE) */
+/* ==========================================================================
+   7. RESPONSIVO PARA CELULAR (ATÉ 768px)
+   ========================================================================== */
 @media (max-width: 768px) {
+    /* Ajuste de margem no topo do hero para celular */
+    .hero-section {
+        margin-top: 150px !important;
+    }
+
     .menu-toggle {
         display: block !important;
     }
@@ -217,13 +236,14 @@ nav a:hover {
         font-size: 0.5rem;
     }
 
+    /* Menu suspenso mobile */
     nav {
         position: absolute;
         top: 100%;
         left: 0;
         width: 100%;
         background-color: #ffffff;
-        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
         border-bottom: 3px solid #b8860b;
         max-height: 0;
         overflow: hidden;
