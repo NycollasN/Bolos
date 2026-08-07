@@ -48,7 +48,7 @@
     top:0;
     left:0;
     width:100%;
-    background:#fdfbf7;
+    background:#f1f1f1;
     box-shadow:0 3px 15px rgba(0,0,0,.08);
     z-index:999;
 }
@@ -62,330 +62,464 @@
     padding:15px 30px;
 }
 
-.logo{
-    text-decoration:none;
-    color:#222;
-    text-align:center;
+/* ESTILO DA LOGO COM MONOGRAMA NE EM DESTAQUE */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
 }
 
-.logo h1{
-    color:#b8860b;
-    font-size:30px;
-    margin:0;
+/* CAIXA DOURADA DO "NE" */
+.logo-box {
+    background-color: transparent;
+    color: #b8860b; /* Texto Dourado */
+    border: 2px solid #b8860b; /* Borda Dourada Elegante */
+    font-family: 'Playfair Display', serif, sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 8px 12px;
+    letter-spacing: 2px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 0 0 1px rgba(184, 134, 11, 0.2);
 }
 
-.logo span{
-    display:block;
-    font-size:11px;
-    letter-spacing:3px;
-    color:#777;
+/* TEXTO DO ATELIÊ */
+/* CONTAINER DA LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none !important; /* Remove qualquer sublinhado de link */
 }
 
+/* CAIXA COM BORDA APENAS NO "NE" (BEM MAIOR E EM DESTAQUE) */
+.logo-box {
+    background-color: transparent;
+    color: #b8860b; /* Dourado */
+    border: 2px solid #b8860b; /* Borda Dourada */
+    font-weight: 800;
+    font-size: 1.6rem; /* Tamanho bem maior para o NE */
+    padding: 6px 12px;
+    letter-spacing: 2px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+}
+
+/* TEXTO SEM NENHUMA BORDA, CAIXA OU SUBLINHADO */
+.logo-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-info h1 {
+    font-size: 0.85rem; /* Texto menor e delicado */
+    color: #3d271d;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    text-decoration: none !important; /* Remove sublinhado */
+    border: none !important; /* Remove qualquer borda */
+    outline: none !important;
+}
+
+.logo-info span {
+    font-size: 0.55rem;
+    color: #8c6b58;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    text-decoration: none !important;
+}
+
+/* RESPONSIVO PARA O CELULAR */
+@media (max-width: 768px) {
+    .logo-box {
+        font-size: 1.3rem;
+        padding: 5px 9px;
+    }
+
+    .logo-info h1 {
+        font-size: 0.75rem;
+    }
+
+    .logo-info span {
+        font-size: 0.5rem;
+    }
+}
 /* MENU */
-
-nav ul{
-    display:flex;
-    list-style:none;
-    gap:35px;
-    margin:0;
-    padding:0;
+/* HEADER & CONTAINER */
+header {
+    background-color: #ffffff;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
 }
 
-nav a{
-    text-decoration:none;
-    color:#333;
-    font-size:17px;
-    transition:.3s;
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
 }
 
-nav a:hover{
-    color:#b8860b;
+/* CORREÇÃO DA LOGO PARA NÃO OCUPAR A TELA TODA */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    max-width: 80%; /* Impede que a logo tome 100% da largura */
 }
 
-/* BOTÃO */
-
-.menu-toggle{
-    display:none;
-    width:40px;
-    height:40px;
-    border:none;
-    background:none;
-    cursor:pointer;
-    position:relative;
+.logo h1 {
+    font-size: 1rem;
+    color: #3d271d;
+    margin: 0;
+    font-weight: bold;
+    white-space: nowrap;
 }
 
-.menu-toggle .bar{
-    position:absolute;
-    left:8px;
-    width:24px;
-    height:3px;
-    background:#333;
-    transition:.3s;
+.logo span {
+    font-size: 9px;
+    color: #8c6b58;
+    letter-spacing: 1px;
+    display: block;
 }
 
-.menu-toggle .bar:nth-child(1){
-    top:11px;
+/* NAVEGAÇÃO DESKTOP */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
 }
 
-.menu-toggle .bar:nth-child(2){
-    top:18px;
+nav a {
+    text-decoration: none;
+    color: #3d271d;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-.menu-toggle .bar:nth-child(3){
-    top:25px;
+nav a:hover {
+    color: #b8860b;
 }
 
-/* ANIMAÇÃO */
-
-.menu-toggle.active .bar:nth-child(1){
-    transform:rotate(45deg);
-    top:18px;
+/* BOTÃO HAMBÚRGUER */
+.menu-toggle {
+    display: none;
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    padding: 0;
+    z-index: 10001;
 }
 
-.menu-toggle.active .bar:nth-child(2){
-    opacity:0;
+.menu-toggle .bar {
+    position: absolute;
+    left: 6px;
+    width: 24px;
+    height: 3px;
+    background: #3d271d;
+    border-radius: 3px;
+    transition: 0.3s ease-in-out;
 }
 
-.menu-toggle.active .bar:nth-child(3){
-    transform:rotate(-45deg);
-    top:18px;
+.menu-toggle .bar:nth-child(1) { top: 9px; }
+.menu-toggle .bar:nth-child(2) { top: 16px; }
+.menu-toggle .bar:nth-child(3) { top: 23px; }
+
+/* ANIMAÇÃO EM X DO BOTÃO */
+.menu-toggle.active .bar:nth-child(1) {
+    transform: rotate(45deg);
+    top: 16px;
 }
 
-/* RESPONSIVO */
+.menu-toggle.active .bar:nth-child(2) {
+    opacity: 0;
+}
 
-@media(max-width:768px){
+.menu-toggle.active .bar:nth-child(3) {
+    transform: rotate(-45deg);
+    top: 16px;
+}
 
-    .menu-toggle{
-        display:block;
+/* RESPONSIVO (CELULAR / TABLET) */
+/* RESPONSIVO COM CORES CLARAS E ELEGANTES */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block !important;
     }
 
-    nav{
-        position:absolute;
-        top:100%;
-        left:0;
-        width:100%;
-        background:#fff;
-        box-shadow:0 10px 20px rgba(0,0,0,.08);
-
-        max-height:0;
-        overflow:hidden;
-        transition:.35s;
+    nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #ffffff; /* Fundo Branco para leitura perfeita */
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        border-bottom: 3px solid #b8860b; /* Borda Dourada no fim do menu */
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease-in-out;
     }
 
-    nav.active{
-        max-height:300px;
+    nav.active {
+        max-height: 350px;
     }
 
-    nav ul{
-        flex-direction:column;
-        gap:0;
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+        margin: 0;
     }
 
-    nav li{
-        border-top:1px solid #eee;
+    nav li {
+        border-top: 1px solid #f2e9e1; /* Divisória suave */
     }
 
-    nav a{
-        display:block;
-        padding:18px;
-        text-align:center;
+    nav a {
+        display: block;
+        padding: 16px;
+        text-align: center;
+        color: #3d271d !important; /* Texto Marrom bem legível */
+        font-size: 16px;
+        font-weight: 700;
+        transition: background 0.3s, color 0.3s;
     }
 
-    .logo span{
-        font-size:10px;
-        letter-spacing:2px;
+    nav a:hover, nav a:active {
+        background-color: #fcf8f2; /* Destaque suave ao tocar */
+        color: #b8860b !important; /* Dourado ao passar o dedo */
     }
 }
-
 /* Espaço do header */
 
-.hero-section{
-    margin-top:95px;
+/* HERO / CARROSSEL HORIZONTAL DE DESTAQUES */
+.hero-section {
+    margin-top: 90px;
+    padding: 2rem 1rem;
 }
 
-        /* HERO CARROSSEL HORIZONTAL */
-        .hero-section {
-            margin-top: 90px;
-            padding: 2rem 1rem;
-        }
+.hero-title {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
 
-        .hero-title {
-            text-align: center;
-            margin-bottom: 1.5rem;
-        }
+.hero-title h2 {
+    font-size: 2.2rem;
+    color: var(--text-dark);
+}
 
-        .hero-title h2 {
-            font-size: 2.2rem;
-            color: var(--text-dark);
-        }
+.hero-title p {
+    color: var(--text-muted);
+}
 
-        .hero-title p {
-            color: var(--text-muted);
-        }
+.hero-carousel {
+    position: relative;
+    max-width: 1100px;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 10px 0 30px;
+}
 
-        .hero-carousel {
-            position: relative;
-            max-width: 1100px;
-            margin: 0 auto;
-            overflow: hidden;
-            padding: 10px 0 30px;
-        }
+.carousel-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
 
-        .carousel-container {
-            position: relative;
-            width: 100%;
-            overflow: hidden;
-        }
+.carousel-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.5s ease-in-out;
+}
 
-        .carousel-track {
-            display: flex;
-            width: 100%;
-            transition: transform 0.5s ease-in-out;
-        }
+/* CARD DO CARROSSEL (DESKTOP) */
+.carousel-slide {
+    min-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 10px;
+}
 
-        /* Card horizontal do Carrossel */
-        .carousel-slide {
-            min-width: 100%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 0 10px;
-        }
+.carousel-card {
+    background: #fff;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 750px;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
 
-        .carousel-card {
-            background: #fff;
-            border-radius: 15px;
-            width: 100%;
-            max-width: 750px;
-            display: flex;
-            flex-direction: row;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-            border: 1px solid rgba(212, 175, 55, 0.3);
-        }
+.carousel-card img {
+    width: 50%;
+    height: 380px;
+    object-fit: cover;
+}
 
-        .carousel-card img {
-            width: 50%;
-            height: 380px;
-            object-fit: cover;
-        }
+.carousel-card-info {
+    width: 50%;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
 
-        .carousel-card-info {
-            width: 50%;
-            padding: 2.5rem 2rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            text-align: left;
-        }
+.carousel-card-info h3 {
+    font-size: 1.6rem;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
 
-        .carousel-card-info h3 {
-            font-size: 1.6rem;
-            color: var(--text-dark);
-            margin-bottom: 0.5rem;
-        }
+.carousel-card-info .price {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--gold-dark);
+    margin-bottom: 1rem;
+}
 
-        .carousel-card-info .price {
-            font-size: 1.4rem;
-            font-weight: 700;
-            color: var(--gold-dark);
-            margin-bottom: 1rem;
-        }
+.carousel-card-info p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
 
-        .carousel-card-info p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            margin-bottom: 1.5rem;
-        }
+/* BOTÕES DE NAVEGAÇÃO DO CARROSSEL */
+.carousel-btn {
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--text-dark);
+    border: 1px solid var(--gold-light);
+    font-size: 1.2rem;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
 
-        /* Botões do Carrossel */
-        .carousel-btn {
-            position: absolute;
-            top: 45%;
-            transform: translateY(-50%);
-            background: rgba(255, 255, 255, 0.9);
-            color: var(--text-dark);
-            border: 1px solid var(--gold-light);
-            font-size: 1.2rem;
-            width: 45px;
-            height: 45px;
-            cursor: pointer;
-            border-radius: 50%;
-            transition: all 0.3s;
-            z-index: 10;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-        }
+.carousel-btn:hover {
+    background: var(--gold-primary);
+    color: #fff;
+}
 
-        .carousel-btn:hover {
-            background: var(--gold-primary);
-            color: #fff;
-        }
+.carousel-btn.prev { left: 5px; }
+.carousel-btn.next { right: 5px; }
 
-        .carousel-btn.prev { left: 5px; }
-        .carousel-btn.next { right: 5px; }
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+}
 
-        .carousel-dots {
-            display: flex;
-            justify-content: center;
-            gap: 8px;
-            margin-top: 15px;
-        }
+.dot {
+    width: 12px;
+    height: 12px;
+    background-color: #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
 
-        .dot {
-            width: 12px;
-            height: 12px;
-            background-color: #ddd;
-            border-radius: 50%;
-            cursor: pointer;
-            transition: background-color 0.3s;
-        }
+.dot.active {
+    background-color: var(--gold-primary);
+}
 
-        .dot.active {
-            background-color: var(--gold-primary);
-        }
+/* BOTÕES GERAIS */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+}
 
-        /* BOTÕES GERAIS */
-        .btn {
-            display: inline-block;
-            padding: 0.8rem 2rem;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            border: none;
-            text-align: center;
-        }
+.btn-gold {
+    background: linear-gradient(45deg, var(--gold-dark), var(--gold-primary));
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+}
 
-        .btn-gold {
-            background: linear-gradient(45deg, var(--gold-dark), var(--gold-primary));
-            color: #fff;
-            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
-        }
+.btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+}
 
-        .btn-gold:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
-        }
+.btn-whatsapp {
+    background-color: var(--whatsapp-green);
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.3s;
+}
 
-        .btn-whatsapp {
-            background-color: var(--whatsapp-green);
-            color: white;
-            padding: 0.7rem 1.2rem;
-            border-radius: 25px;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            transition: background 0.3s;
-        }
+.btn-whatsapp:hover {
+    background-color: #1ebc57;
+}
 
-        .btn-whatsapp:hover {
-            background-color: #1ebc57;
-        }
+/* REGRA RESPONSIVA PARA CELULAR (IMAGEM NO TOPO E TEXTO ABAIXO) */
+@media (max-width: 768px) {
+    .hero-section {
+        margin-top: 20px;
+        padding: 1rem 0.5rem;
+    }
+
+    .carousel-card {
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .carousel-card img {
+        width: 100%;
+        height: 240px;
+    }
+
+    .carousel-card-info {
+        width: 100%;
+        padding: 1.5rem 1.2rem;
+        text-align: center;
+    }
+}
 
         /* CATÁLOGO GRID */
         .section-title {
@@ -778,10 +912,278 @@ footer {
         gap: 1.5rem;
     }
 }
+
+
+
+
+
+
+
+
+/*tamanhos do blo */ /* Seção Geral de Tamanhos */
+/* Seção Geral de Tamanhos */
+.tamanhos-section {
+    padding: 60px 20px;
+    background-color: #fcf8f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tamanhos-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #4a2c2a;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #7d6361;
+    margin-bottom: 40px;
+}
+
+/* Grid de Cartões */
+.tamanhos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    align-items: center;
+}
+
+/* Cartão Totalmente Clicável */
+.tamanho-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 35px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 2px solid transparent;
+    position: relative;
+    cursor: pointer; /* Transforma o cursor na mãozinha de clique */
+    user-select: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse ou tocar */
+.tamanho-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+    border-color: #25d366;
+}
+
+/* Destaque do Tamanho M */
+.tamanho-card.decolado {
+    border-color: #25d366;
+}
+
+.mais-vendido {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #25d366;
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+/* Círculo com a letra do Tamanho (P, M, G) */
+.tamanho-badge {
+    width: 65px;
+    height: 65px;
+    background-color: #f7e1d7;
+    color: #4a2c2a;
+    font-size: 1.8rem;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.tamanho-badge.destaque,
+.tamanho-card:hover .tamanho-badge {
+    background-color: #25d366;
+    color: #ffffff;
+}
+
+.tamanho-nome {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.tamanho-peso {
+    display: block;
+    font-size: 0.95rem;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+/* Lista de Detalhes */
+.tamanho-detalhes {
+    list-style: none;
+    padding: 15px 0 0 0;
+    margin: 0;
+    text-align: left;
+    border-top: 1px dashed #eee;
+}
+
+.tamanho-detalhes li {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tamanho-detalhes li i {
+    color: #25d366;
+    font-size: 1.1rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 1.8rem;
+    }
+    .tamanhos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+
+/*sabores*/
+
+
+
+
+/* Seção de Sabores */
+/* Seção de Sabores */
+.sabores-section {
+    padding: 60px 20px;
+    background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sabores-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #4a2c2a;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #7d6361;
+    margin-bottom: 40px;
+}
+
+/* Grid de Sabores */
+.sabores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+/* Cartão 100% Clicável */
+.sabor-card {
+    background-color: #fcf8f6;
+    border: 2px solid #f0e6e4;
+    border-radius: 12px;
+    padding: 25px 15px;
+    text-align: center;
+    position: relative;
+    cursor: pointer; /* Cursor de mãozinha ao passar por cima */
+    user-select: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+.sabor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    border-color: #25d366;
+}
+
+/* Ícones */
+.sabor-icon {
+    font-size: 2rem;
+    color: #8c6b58;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+}
+
+.sabor-card:hover .sabor-icon {
+    color: #25d366;
+}
+
+/* Nome do Sabor */
+.sabor-nome {
+    font-size: 1.1rem;
+    color: #3d271d;
+    font-weight: 600;
+}
+
+/* Destaque para o Bolo de Noiva */
+.sabor-card.destaque-noiva {
+    background: linear-gradient(135deg, #fffcf9 0%, #f7ebd9 100%);
+    border-color: #d6beaa;
+}
+
+.badge-tradicional {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #3d271d;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .sabores-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+
+
+
     </style>
 
 
 
+<!-- CDN do Font Awesome 6 -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
@@ -789,27 +1191,32 @@ footer {
     <!-- HEADER / MENU -->
 <header>
     <div class="nav-container">
+        <!-- LOGO -->
+   <a href="#" class="logo">
+    <div class="logo-box">NE</div>
+    <div class="logo-info">
+        <h1>ATELIÊ NEIDINHA</h1>
+        <span>BOLOS FINOS</span>
+    </div>
+</a>
 
-        <a href="#" class="logo">
-            <h1>NE</h1>
-            <span>ATELIÊ NEIDINHA • BOLOS FINOS</span>
-        </a>
-
-        <!-- Menu Hambúrguer -->
+        <!-- BOTÃO HAMBÚRGUER (Com barras feitas em HTML puro) -->
         <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
             <span class="bar"></span>
             <span class="bar"></span>
             <span class="bar"></span>
         </button>
 
+        <!-- MENU DE NAVEGAÇÃO -->
         <nav id="nav-menu">
             <ul>
                 <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#tamanhos">Tamanhos</a></li>
+                <li><a href="#sabores">Sabores</a></li>
                 <li><a href="#degustacao">Agendar Prova</a></li>
                 <li><a href="#localizacao">Endereço</a></li>
             </ul>
         </nav>
-
     </div>
 </header>
 
@@ -826,66 +1233,57 @@ footer {
                     
                     <!-- Slide 1 -->
                     <div class="carousel-slide">
-                        <div class="carousel-card">
-                            <img src="logo.jpeg" alt="Bolo Coração">
-                            <div class="carousel-card-info">
-                                <h3>Sua Vida Mais Doce</h3>
-                                
-                                <p>Temos os melhores bolos para transformar qualquer momento em uma celebração inesquecível! Trabalhamos com uma grande variedade de sabores e decorações exclusivas. Venha conferir nossas opções e encomende o seu!</p>
-                                <a href="#" onclick="comprarBolo('Bolo Coração')" class="btn-whatsapp">
-                                    <i class="fab fa-whatsapp"></i> Conversar com a empresa
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
+    <div class="carousel-card">
+        <img src="logo.jpeg" alt="Bolo Coração">
+        <div class="carousel-card-info">
+            <h3>Sua Vida Mais Doce</h3>
+            <p>Temos os melhores bolos para transformar qualquer momento em uma celebração inesquecível! Trabalhamos com uma grande variedade de sabores e decorações exclusivas. Venha conferir nossas opções e encomende o seu!</p>
+            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20bolos%20e%20encomendar%20o%20meu." target="_blank" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+            </a>
+        </div>
+    </div>
+</div>
                     <!-- Slide 2 -->
-                    <div class="carousel-slide">
-                        <div class="carousel-card">
-                            <img src="festa.jpg" alt="Bolo de noiva florzinha">
-                            <div class="carousel-card-info">
-                                <h3>Bolos exclusivos para você</h3>
-                               
-                                <p>festas, Casamento e comemorações é a nossa especialidade</p>
-                                <a href="#" onclick="comprarBolo('Bolo de noiva florzinha')" class="btn-whatsapp">
-                                    <i class="fab fa-whatsapp"></i> Conversar com a empresa
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Slide 3 -->
-                    <div class="carousel-slide">
-                        <div class="carousel-card">
-                            <img src="variedades.jpg" alt="Bolo noiva Dia da mulher">
-                            <div class="carousel-card-info">
-                                <h3>Melhores preços é aqui!!</h3>
-                              
-                                <p>Preços acessíveis e produtos de qualidade, venha conferir! </p>
-                                <a href="#" onclick="comprarBolo('Bolo noiva Dia da mulher')" class="btn-whatsapp">
-                                    <i class="fab fa-whatsapp"></i> Conversar com a empresa
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+              <div class="carousel-slide">
+    <div class="carousel-card">
+        <img src="ggg.png" alt="Bolo de noiva florzinha">
+        <div class="carousel-card-info">
+            <h3>Bolos exclusivos para você</h3>
+            <p>Festas, Casamento e comemorações é a nossa especialidade</p>
+            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20os%20bolos%20exclusivos%20para%20festas%20e%20casamentos." target="_blank" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+            </a>
+        </div>
+    </div>
+</div>
+             <!-- Slide 3 -->
+<div class="carousel-slide">
+    <div class="carousel-card">
+        <img src="sinha.png" alt="Bolo noiva Dia da mulher">
+        <div class="carousel-card-info">
+            <h3>Melhores preços é aqui!!</h3>
+            <p>Preços acessíveis e produtos de qualidade, venha conferir!</p>
+            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20com%20pre%C3%A7os%20acess%C3%ADveis." target="_blank" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+            </a>
+        </div>
+    </div>
+</div>
 
                     <!-- Slide 4 -->
-                    <div class="carousel-slide">
-                        <div class="carousel-card">
-                            <img src="flores c.png" alt="Bolo ABC">
-                            <div class="carousel-card-info">
-                                <h3>Flores comestíveis e artificiais</h3>
-                                
-                                <p>Melhor decoração para sua festa</p>
-                                <a href="#" onclick="comprarBolo('Bolo ABC')" class="btn-whatsapp">
-                                    <i class="fab fa-whatsapp"></i> Conversar com a empresa
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-
+                  <div class="carousel-slide">
+    <div class="carousel-card">
+        <img src="flores c.png" alt="Bolo ABC">
+        <div class="carousel-card-info">
+            <h3>Flores comestíveis e artificiais</h3>
+            <p>Melhor decoração para sua festa</p>
+            <a href="https://api.whatsapp.com/send?phone=5581988389358&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20decora%C3%A7%C3%B5es%20com%20flores%20comest%C3%ADveis%20e%20artificiais." target="_blank" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Conversar com a empresa
+            </a>
+        </div>
+    </div>
+</div>
                 <!-- Botões de Navegação -->
                 <button class="carousel-btn prev" id="prevBtn" aria-label="Anterior">&#10094;</button>
                 <button class="carousel-btn next" id="nextBtn" aria-label="Próximo">&#10095;</button>
@@ -902,7 +1300,7 @@ footer {
     </section>
 
     <!-- CATÁLOGO DE BOLOS -->
-   <main class="container" id="catalogo">
+  <main class="container" id="catalogo">
     <h2 class="section-title">Nosso Catálogo</h2>
     
     <div class="catalog-grid">
@@ -912,10 +1310,10 @@ footer {
             <img src="buke.jpeg" alt="Bolo Coração" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">bolo buquê</h3>
-                <p class="cake-desc">Bolo de noiva</p>
+                <p class="cake-desc">Bolo de noiva. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 200</span>
-                    <a href="#" onclick="comprarBolo('Bolo coração')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 200,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'bolo buquê', 'R$ 200,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -927,10 +1325,10 @@ footer {
             <img src="floral.jpeg" alt="Bolo de noiva florzinha" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo floral</h3>
-                <p class="cake-desc">Bolo floral elegante e sofisticado</p>
+                <p class="cake-desc">Bolo floral elegante e sofisticado. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 200,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo de noiva florzinha')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo floral', 'R$ 200,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -942,10 +1340,10 @@ footer {
             <img src="vaso.jpg" alt="Bolo noiva Dia da mulher" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo vazo</h3>
-                <p class="cake-desc">Bolo decorado em formato de vaso com acabamento elegante</p>
+                <p class="cake-desc">Bolo decorado em formato de vaso com acabamento elegante. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 160,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo noiva Dia da mulher')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo vazo', 'R$ 160,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -956,11 +1354,11 @@ footer {
         <div class="cake-card">
             <img src="d.jpeg" alt="Bolo ABC" class="cake-img">
             <div class="cake-info">
-              <h3 class="cake-title">Bolo Noiva – Dia da Mulher</h3>
-<p class="cake-desc">Bolo de noiva com acabamento em pasta americana</p>
+                <h3 class="cake-title">Bolo Noiva – Dia da Mulher</h3>
+                <p class="cake-desc">Bolo de noiva com acabamento em pasta americana. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo ABC')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo Noiva – Dia da Mulher', 'R$ 120,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -972,10 +1370,10 @@ footer {
             <img src="boc.jpeg" alt="Bolo de noiva orquídea" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo chantilly 500g</h3>
-                <p class="cake-desc">Acabamento prfeito para você</p>
+                <p class="cake-desc">Acabamento perfeito para você. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo de noiva orquídea')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo chantilly 500g', 'R$ 80,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -987,10 +1385,10 @@ footer {
             <img src="mini flor.jpg" alt="Bolo buquê" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo mini flor</h3>
-                <p class="cake-desc">Bolo artesanal com mini flores delicadas</p>
+                <p class="cake-desc">Bolo artesanal com mini flores delicadas. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo buquê')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo mini flor', 'R$ 120,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1002,10 +1400,10 @@ footer {
             <img src="São oão.jpeg" alt="Bolo de noiva perolado" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo chatininho São João</h3>
-                <p class="cake-desc">Tem dois kg e cada um sai por 80 R$ , valor dos dois endereços feitos a mão 40 R$</p>
+                <p class="cake-desc">Tem dois kg e cada um sai por 80 R$ , valor dos dois endereços feitos a mão 40 R$. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo de noiva perolado')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo chatininho São João', 'R$ 80,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1014,13 +1412,13 @@ footer {
 
         <!-- Item 8 -->
         <div class="cake-card">
-            <img src="foto-bolo-8.jpg" alt="Bolo de noiva Minnie" class="cake-img">
+            <img src="ide.f.jpeg" alt="Bolo de noiva Minnie" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva Minnie</h3>
-                <p class="cake-desc">Pintado à mão com tema infantil e florzinhas</p>
+                <h3 class="cake-title">Bolo de noiva vermelha</h3>
+                <p class="cake-desc">Bolo perfeito para você estar degustando. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo de noiva Minnie')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 250,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva vermelha', 'R$ 250,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1029,13 +1427,13 @@ footer {
 
         <!-- Item 9 -->
         <div class="cake-card">
-            <img src="foto-bolo-9.jpg" alt="Bolo Náutico" class="cake-img">
+            <img src="uu.jpeg" alt="Bolo Náutico" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo Náutico</h3>
-                <p class="cake-desc">Bolo em chantininho com topo temático incluso</p>
+                <p class="cake-desc">Comemore o amor pelo Náutico com muito sabor e estilo! Nosso Bolo Temático Náutico é feito sob medida para os torcedores mais apaixonados. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 140,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo Náutico')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo Náutico', 'R$ 140,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1044,13 +1442,13 @@ footer {
 
         <!-- Item 10 -->
         <div class="cake-card">
-            <img src="foto-bolo-10.jpg" alt="Bolo chantilly 500g" class="cake-img">
+            <img src="pp.jpeg" alt="Bolo chantilly 500g" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo chantilly 500g</h3>
-                <p class="cake-desc">Com papel de arroz temático (Sonic) em caixa presente</p>
+                <p class="cake-desc">Com papel de arroz temático (Sonic) em caixa presente. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 80,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo chantilly 500g')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo chantilly 500g (Sonic)', 'R$ 80,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1062,10 +1460,10 @@ footer {
             <img src="abcdefg.jpeg" alt="Bolo no chantilly" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo ABC</h3>
-                <p class="cake-desc">Perfeito para comemorar o mêsversario do seu filho , com pasta americana 800gr</p>
+                <p class="cake-desc">Perfeito para comemorar o mesversário do seu filho, com pasta americana 800g. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 120,00/kg</span>
-                    <a href="#" onclick="comprarBolo('Bolo no chantilly')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo ABC', 'R$ 120,00/kg')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1076,11 +1474,11 @@ footer {
         <div class="cake-card">
             <img src="bff.jpg" alt="Bento Cake" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo de noiva flozinha</h3>
-                <p class="cake-desc">Embalagem e decoração por fora do valor</p>
+                <h3 class="cake-title">Bolo de noiva florzinha</h3>
+                <p class="cake-desc">Embalagem e decoração por fora do valor. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 120,00</span>
-                    <a href="#" onclick="comprarBolo('Bento Cake Divertido')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva florzinha', 'R$ 120,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1092,10 +1490,10 @@ footer {
             <img src="WhatsApp Image 2026-08-05 at 23.53.04.jpeg" alt="Bolo Chantininho Dourado" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Bolo de noiva</h3>
-                <p class="cake-desc">2k sem embalagem</p>
+                <p class="cake-desc">2kg sem embalagem. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
                     <span class="cake-price">R$ 160,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo Chantininho Dourado')" class="btn-whatsapp">
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (2kg)', 'R$ 160,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1104,13 +1502,13 @@ footer {
 
         <!-- Item 14 -->
         <div class="cake-card">
-            <img src="foto-bolo-14.jpg" alt="Torta Vulcão" class="cake-img">
+            <img src="nn.jpeg" alt="Torta Vulcão" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Torta Vulcão Ninho & Nutella</h3>
-                <p class="cake-desc">Massa fofinha com erupção generosa de recheio</p>
+                <h3 class="cake-title">Bolo dia dos pais</h3>
+                <p class="cake-desc">Dia dos pais e toda família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 95,00</span>
-                    <a href="#" onclick="comprarBolo('Torta Vulcão Ninho & Nutella')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 50,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo dia dos pais', 'R$ 50,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1119,13 +1517,13 @@ footer {
 
         <!-- Item 15 -->
         <div class="cake-card">
-            <img src="foto-bolo-15.jpg" alt="Caixa Doces Finos" class="cake-img">
+            <img src="vv.jpeg" alt="Caixa Doces Finos" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Caixa Doces Finos</h3>
-                <p class="cake-desc">Caixa com 12 doces artesanais e refinados</p>
+                <h3 class="cake-title">Bolo de chantininho Laço</h3>
+                <p class="cake-desc">2 kilos 160,00 + 40,00 dos adicionais laços e miçangas. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 54,00</span>
-                    <a href="#" onclick="comprarBolo('Caixa Doces Finos')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 200,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de chantininho Laço', 'R$ 200,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1134,13 +1532,13 @@ footer {
 
         <!-- Item 16 -->
         <div class="cake-card">
-            <img src="foto-bolo-16.jpg" alt="Bolo Tradicional Rendado" class="cake-img">
+            <img src="dodo.jpeg" alt="Bolo Tradicional Rendado" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo Tradicional Rendado</h3>
-                <p class="cake-desc">Receita clássica com frutas, vinho do Porto e glacê (1kg)</p>
+                <h3 class="cake-title">Bolo de noiva</h3>
+                <p class="cake-desc">Todo comestível. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 110,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo Tradicional Rendado')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 120,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva', 'R$ 120,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1149,13 +1547,13 @@ footer {
 
         <!-- Item 17 -->
         <div class="cake-card">
-            <img src="foto-bolo-17.jpg" alt="Mini Bolo Lembrancinha" class="cake-img">
+            <img src="ttt.jpeg" alt="Mini Bolo Lembrancinha" class="cake-img">
             <div class="cake-info">
                 <h3 class="cake-title">Mini Bolo Lembrancinha</h3>
-                <p class="cake-desc">Porção individual de bolo de noiva em caixinha acrílica</p>
+                <p class="cake-desc">Um toque de doçura e sofisticação para o seu grande dia. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 25,00</span>
-                    <a href="#" onclick="comprarBolo('Mini Bolo Lembrancinha')" class="btn-whatsapp">
+                    <span class="cake-price">Sob Consulta</span>
+                    <a href="#" onclick="comprarBolo(event, 'Mini Bolo Lembrancinha', 'Sob Consulta')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1164,13 +1562,13 @@ footer {
 
         <!-- Item 18 -->
         <div class="cake-card">
-            <img src="foto-bolo-18.jpg" alt="Kit Festa Petit" class="cake-img">
+            <img src="mm.jpeg" alt="Kit Festa Petit" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Kit Festa Petit</h3>
-                <p class="cake-desc">1 Bolo 1kg + 20 Brigadeiros + 10 Mini Cupcakes</p>
+                <h3 class="cake-title">Bolo de noiva girassol</h3>
+                <p class="cake-desc">Topo de bolo e flores comestíveis é adicional. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 220,00</span>
-                    <a href="#" onclick="comprarBolo('Kit Festa Petit')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 120,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva girassol', 'R$ 120,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1179,13 +1577,13 @@ footer {
 
         <!-- Item 19 -->
         <div class="cake-card">
-            <img src="foto-bolo-19.jpg" alt="Bolo Casamento 3 Andares" class="cake-img">
+            <img src="oo.jpeg" alt="Bolo Casamento 3 Andares" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo Casamento 3 Andares</h3>
-                <p class="cake-desc">Suntuoso bolo decorado com flores comestíveis esculpidas</p>
+                <h3 class="cake-title">Bolo de noiva</h3>
+                <p class="cake-desc">3,500kg, Rende até 18 fatias. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 650,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo Casamento 3 Andares')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 350,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (3,5kg)', 'R$ 350,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1194,13 +1592,13 @@ footer {
 
         <!-- Item 20 -->
         <div class="cake-card">
-            <img src="foto-bolo-20.jpg" alt="Caixa de Macarons" class="cake-img">
+            <img src="azul.jpeg" alt="Caixa de Macarons" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Caixa de Macarons</h3>
-                <p class="cake-desc">8 macarons franceses artesanais em sabores variados</p>
+                <h3 class="cake-title">Bolo de noiva fundo do mar</h3>
+                <p class="cake-desc">O melhor para você. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 58,00</span>
-                    <a href="#" onclick="comprarBolo('Caixa de Macarons')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 140,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva fundo do mar', 'R$ 140,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1209,13 +1607,13 @@ footer {
 
         <!-- Item 21 -->
         <div class="cake-card">
-            <img src="foto-bolo-21.jpg" alt="Bolo Red Velvet" class="cake-img">
+            <img src="ave.jpeg" alt="Bolo Red Velvet" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo Red Velvet</h3>
-                <p class="cake-desc">Massa aveludada com recheio cremoso de cream cheese</p>
+                <h3 class="cake-title">Bolo de noiva</h3>
+                <p class="cake-desc">1kg. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 150,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo Red Velvet')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 100,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva (1kg)', 'R$ 100,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1226,11 +1624,11 @@ footer {
         <div class="cake-card">
             <img src="7.jpeg" alt="Bolo Floresta Encantada" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo no chatilly 80 R$</h3>
-                <p class="cake-desc">Esse é um bolo que qulidade , para comemorar junto com a familia</p>
+                <h3 class="cake-title">Bolo no chantilly</h3>
+                <p class="cake-desc">Esse é um bolo de qualidade, para comemorar junto com a família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 80</span>
-                    <a href="#" onclick="comprarBolo('Bolo Floresta Encantada')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 80,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo no chantilly', 'R$ 80,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1239,13 +1637,13 @@ footer {
 
         <!-- Item 23 -->
         <div class="cake-card">
-            <img src="WhatsApp Image 2026-08-05 at 23.51.25.jpeg" alt="Caixa Presente Luxo" class="cake-img">
+            <img src="ccerveja.jpeg" alt="Caixa Presente Luxo" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Chantinho estruturado</h3>
-                <p class="cake-desc">Perfito par curtir com a familia</p>
+                <h3 class="cake-title">Bolo chantilly</h3>
+                <p class="cake-desc">Perfeito para curtir com a família, 1kg. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 750,00</span>
-                    <a href="#" onclick="comprarBolo('Caixa Presente Luxo')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 80,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo chantilly (1kg)', 'R$ 80,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1254,13 +1652,13 @@ footer {
 
         <!-- Item 24 -->
         <div class="cake-card">
-            <img src="foto-bolo-24.jpg" alt="Bolo Mesversário" class="cake-img">
+            <img src="doce.jpg" alt="Bolo Mesversário" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bolo Mesversário</h3>
-                <p class="cake-desc">Decorado em chantininho com temas delicados para bebês</p>
+                <h3 class="cake-title">Bolo chantilly Chá Revelação</h3>
+                <p class="cake-desc">Caixa de presente adicional. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 110,00</span>
-                    <a href="#" onclick="comprarBolo('Bolo Mesversário')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 80,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo chantilly Chá Revelação', 'R$ 80,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1269,13 +1667,13 @@ footer {
 
         <!-- Item 25 -->
         <div class="cake-card">
-            <img src="foto-bolo-25.jpg" alt="Bem-Casados (Pacote com 10)" class="cake-img">
+            <img src="boo.jpeg" alt="Bem-Casados (Pacote com 10)" class="cake-img">
             <div class="cake-info">
-                <h3 class="cake-title">Bem-Casados (Pacote c/ 10)</h3>
-                <p class="cake-desc">Recheio artesanal de doce de leite ou bolo de noiva</p>
+                <h3 class="cake-title">Bolo de noiva orquídea</h3>
+                <p class="cake-desc">Perfeito para curtir com a família. <br><strong>Adicionais:</strong> Topo de bolo, Flores comestíveis, Flores artificiais, Glitter, Pérolas.</p>
                 <div class="cake-bottom">
-                    <span class="cake-price">R$ 65,00</span>
-                    <a href="#" onclick="comprarBolo('Bem-Casados (Pacote c/ 10)')" class="btn-whatsapp">
+                    <span class="cake-price">R$ 200,00</span>
+                    <a href="#" onclick="comprarBolo(event, 'Bolo de noiva orquídea', 'R$ 200,00')" class="btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Comprar
                     </a>
                 </div>
@@ -1284,6 +1682,126 @@ footer {
 
     </div>
 </main>
+
+
+
+
+
+
+<section class="tamanhos-section" id="tamanhos">
+    <div class="container">
+        <h2 class="section-title">Tamanhos de Bolo</h2>
+        <p class="section-subtitle">Clique no tamanho desejado para encomendar via WhatsApp</p>
+
+        <div class="tamanhos-grid">
+            <!-- Tamanho P (Card 100% Clicável) -->
+            <div class="tamanho-card" onclick="irParaWhatsapp('Pequeno (P)', 'Até 10 fatias - 1,0kg a 1,2kg')">
+                <div class="tamanho-badge">P</div>
+                <h3 class="tamanho-nome">Bolo Pequeno</h3>
+                <span class="tamanho-peso">Aprox. 1,0 kg a 1,2 kg</span>
+                
+                <ul class="tamanho-detalhes">
+                    <li><i class="fas fa-users"></i> Rende até <strong>10 fatias</strong></li>
+                    <li><i class="fas fa-birthday-cake"></i> 15cm de diâmetro</li>
+                    <li><i class="fas fa-heart"></i> Ideal para mini festas e reuniões íntimas</li>
+                </ul>
+            </div>
+
+            <!-- Tamanho M (Card 100% Clicável) -->
+            <div class="tamanho-card decolado" onclick="irParaWhatsapp('Médio (M)', 'Até 20 fatias - 2,0kg a 2,2kg')">
+                <div class="tamanho-badge destaque">M</div>
+                <span class="mais-vendido">Mais Pedido</span>
+                <h3 class="tamanho-nome">Bolo Médio</h3>
+                <span class="tamanho-peso">Aprox. 2,0 kg a 2,2 kg</span>
+                
+                <ul class="tamanho-detalhes">
+                    <li><i class="fas fa-users"></i> Rende até <strong>20 fatias</strong></li>
+                    <li><i class="fas fa-birthday-cake"></i> 20cm de diâmetro</li>
+                    <li><i class="fas fa-heart"></i> Perfeito para festas de aniversário da família</li>
+                </ul>
+            </div>
+
+            <!-- Tamanho G (Card 100% Clicável) -->
+            <div class="tamanho-card" onclick="irParaWhatsapp('Grande (G)', '30 a 35 fatias - 3,0kg a 3,5kg')">
+                <div class="tamanho-badge">G</div>
+                <h3 class="tamanho-nome">Bolo Grande</h3>
+                <span class="tamanho-peso">Aprox. 3,0 kg a 3,5 kg</span>
+                
+                <ul class="tamanho-detalhes">
+                    <li><i class="fas fa-users"></i> Rende até <strong>30 a 35 fatias</strong></li>
+                    <li><i class="fas fa-birthday-cake"></i> 25cm de diâmetro</li>
+                    <li><i class="fas fa-heart"></i> Excelente para grandes celebrações e eventos</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="sabores-section" id="sabores">
+    <div class="container">
+        <h2 class="section-title">Nossos Sabores</h2>
+        <p class="section-subtitle">Clique no sabor desejado para iniciar seu pedido no WhatsApp</p>
+
+        <div class="sabores-grid">
+            <!-- Sabor 1 -->
+            <div class="sabor-card" onclick="escolherSabor('Chocolate')">
+                <div class="sabor-icon"><i class="fas fa-cookie-bite"></i></div>
+                <h3 class="sabor-nome">Chocolate</h3>
+            </div>
+
+            <!-- Sabor 2 -->
+            <div class="sabor-card" onclick="escolherSabor('Ninho')">
+                <div class="sabor-icon"><i class="fas fa-glass-whiskey"></i></div>
+                <h3 class="sabor-nome">Ninho</h3>
+            </div>
+
+            <!-- Sabor 3 -->
+            <div class="sabor-card" onclick="escolherSabor('Morango')">
+                <div class="sabor-icon"><i class="fas fa-seedling"></i></div>
+                <h3 class="sabor-nome">Morango</h3>
+            </div>
+
+            <!-- Sabor 4 -->
+            <div class="sabor-card" onclick="escolherSabor('Abacaxi')">
+                <div class="sabor-icon"><i class="fas fa-sun"></i></div>
+                <h3 class="sabor-nome">Abacaxi</h3>
+            </div>
+
+            <!-- Sabor 5 -->
+            <div class="sabor-card" onclick="escolherSabor('Limão')">
+                <div class="sabor-icon"><i class="fas fa-lemon"></i></div>
+                <h3 class="sabor-nome">Limão</h3>
+            </div>
+
+            <!-- Sabor 6 -->
+            <div class="sabor-card" onclick="escolherSabor('Maracujá')">
+                <div class="sabor-icon"><i class="fas fa-circle"></i></div>
+                <h3 class="sabor-nome">Maracujá</h3>
+            </div>
+
+            <!-- Sabor 7 -->
+            <div class="sabor-card" onclick="escolherSabor('Bem Casado')">
+                <div class="sabor-icon"><i class="fas fa-heart"></i></div>
+                <h3 class="sabor-nome">Bem Casado</h3>
+            </div>
+
+            <!-- Sabor 8 -->
+            <div class="sabor-card" onclick="escolherSabor('Brigadeiro Gourmet')">
+                <div class="sabor-icon"><i class="fas fa-crown"></i></div>
+                <h3 class="sabor-nome">Brigadeiro Gourmet</h3>
+            </div>
+
+            <!-- Sabor 9 -->
+            <div class="sabor-card destaque-noiva" onclick="escolherSabor('Bolo de Noiva')">
+                <div class="sabor-icon"><i class="fas fa-gem"></i></div>
+                <h3 class="sabor-nome">Bolo de Noiva</h3>
+                <span class="badge-tradicional">Tradicional</span>
+            </div>
+        </div>
+    </div>
+</section>
         <!-- SESSÃO AGENDAMENTO DE DEGUSTAÇÃO / PROVA -->
         <section class="degustacao-section" id="degustacao">
             <div class="degustacao-container">
@@ -1403,96 +1921,186 @@ footer {
 
     <!-- JAVASCRIPT -->
     <script>
-        const SEU_NUMERO_WHATSAPP = "5581999999999"; 
+      // CONFIGURAÇÕES GERAIS
+const SEU_NUMERO_WHATSAPP = "5581988389358";
 
-        function comprarBolo(nomeBolo) {
-            const mensagem = `Olá! Gostaria de encomendar o *${nomeBolo}* que vi no site.`;
-            const url = `https://wa.me/${SEU_NUMERO_WHATSAPP}?text=${encodeURIComponent(mensagem)}`;
-            window.open(url, '_blank');
-        }
-
-        function agendarProva(event) {
-            event.preventDefault();
-
-            const nome = document.getElementById('nome').value;
-            const telefone = document.getElementById('telefone').value;
-            const data = document.getElementById('data').value;
-            const hora = document.getElementById('hora').value;
-            const evento = document.getElementById('evento').value;
-
-            const dataFormatada = data.split('-').reverse().join('/');
-
-            let mensagem = `*Solicitação de Agendamento de Prova*\n\n`;
-            mensagem += `*Nome:* ${nome}\n`;
-            mensagem += `*Contato:* ${telefone}\n`;
-            mensagem += `*Data:* ${dataFormatada}\n`;
-            mensagem += `*Horário:* ${hora}\n`;
-            if (evento) {
-                mensagem += `*Evento:* ${evento}\n`;
-            }
-
-            const url = `https://wa.me/${SEU_NUMERO_WHATSAPP}?text=${encodeURIComponent(mensagem)}`;
-            window.open(url, '_blank');
-        }
-
-        // JavaScript do Carrossel Horizontal
-        const track = document.getElementById('carouselTrack');
-        const dots = document.querySelectorAll('.dot');
-        let currentIndex = 0;
-        const totalSlides = 4;
-
-        function updateCarousel() {
-            track.style.transform = `translateX(-${currentIndex * 100}%)`;
-            dots.forEach((dot, index) => {
-                dot.classList.toggle('active', index === currentIndex);
-            });
-        }
-
-        document.getElementById('nextBtn').addEventListener('click', () => {
-            currentIndex = (currentIndex + 1) % totalSlides;
-            updateCarousel();
-        });
-
-        document.getElementById('prevBtn').addEventListener('click', () => {
-            currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
-            updateCarousel();
-        });
-
-        function goToSlide(index) {
-            currentIndex = index;
-            updateCarousel();
-        }
-
-        // Troca automática a cada 5 segundos
-        setInterval(() => {
-            currentIndex = (currentIndex + 1) % totalSlides;
-            updateCarousel();
-        }, 5000);
-
-
-
-        const menuToggle = document.getElementById("menu-toggle");
+/* ==========================================
+   1. MENU HAMBÚRGUER (MOBILE)
+   ========================================== */
+const menuToggle = document.getElementById("menu-toggle");
 const navMenu = document.getElementById("nav-menu");
 
-menuToggle.addEventListener("click", () => {
-
-    menuToggle.classList.toggle("active");
-    navMenu.classList.toggle("active");
-
-});
-
-// Fecha ao clicar em um link
-
-document.querySelectorAll("#nav-menu a").forEach(link => {
-
-    link.addEventListener("click", () => {
-
-        menuToggle.classList.remove("active");
-        navMenu.classList.remove("active");
-
+if (menuToggle && navMenu) {
+    // Abre/Fecha o menu ao clicar no botão
+    menuToggle.addEventListener("click", () => {
+        menuToggle.classList.toggle("active");
+        navMenu.classList.toggle("active");
     });
 
-});
+    // Fecha o menu ao clicar em qualquer link
+    document.querySelectorAll("#nav-menu a").forEach(link => {
+        link.addEventListener("click", () => {
+            menuToggle.classList.remove("active");
+            navMenu.classList.remove("active");
+        });
+    });
+}
+
+/* ==========================================
+   2. WHATSAPP & PEDIDOS
+   ========================================== */
+
+// Função unificada para compra de bolos
+function comprarBolo(event, nomeBolo, precoBolo) {
+    if (event && event.preventDefault) {
+        event.preventDefault();
+    }
+
+    // Caso seja chamada apenas com nomeBolo (ex: comprarBolo('Bolo Red Velvet'))
+    if (!precoBolo) {
+        precoBolo = "A consultar";
+    }
+
+    const mensagem = "Eu tenho interesse no * " + nomeBolo + " * (Valor: " + precoBolo + ")\n\n" +
+        "Adicionais:\n" +
+        "• Topo de bolo\n" +
+        "• Flores comestíveis\n" +
+        "• Flores artificiais\n" +
+        "• Glitter\n" +
+        "• Pérolas\n\n" +
+        "Sabores: Chocolate, Ninho, Morango, Abacaxi, Limão, Maracujá, Bem casado, Brigadeiro gourmet, Bolo de noiva.\n\n" +
+        "Cobertura: Chantilly ou Pasta americana\n\n" +
+        "Nome do cliente:\n" +
+        "Data de entrega:\n" +
+        "Horário da entrega:\n" +
+        "Forma de pagamento:\n" +
+        "Sabor do bolo:";
+
+    const urlWhatsapp = `https://wa.me/${SEU_NUMERO_WHATSAPP}?text=${encodeURIComponent(mensagem)}`;
+    window.open(urlWhatsapp, "_blank");
+}
+
+// Função para agendamento de degustação
+function agendarProva(event) {
+    event.preventDefault();
+
+    const nome = document.getElementById('nome').value;
+    const telefone = document.getElementById('telefone').value;
+    const data = document.getElementById('data').value;
+    const hora = document.getElementById('hora').value;
+    const evento = document.getElementById('evento').value;
+
+    const dataFormatada = data ? data.split('-').reverse().join('/') : '';
+
+    let mensagem = `*Solicitação de Agendamento de Prova*\n\n`;
+    mensagem += `*Nome:* ${nome}\n`;
+    mensagem += `*Contato:* ${telefone}\n`;
+    mensagem += `*Data:* ${dataFormatada}\n`;
+    mensagem += `*Horário:* ${hora}\n`;
+    if (evento) {
+        mensagem += `*Evento:* ${evento}\n`;
+    }
+
+    const url = `https://wa.me/${SEU_NUMERO_WHATSAPP}?text=${encodeURIComponent(mensagem)}`;
+    window.open(url, '_blank');
+}
+
+/* ==========================================
+   3. CARROSSEL HORIZONTAL
+   ========================================== */
+const track = document.getElementById('carouselTrack');
+const dots = document.querySelectorAll('.dot');
+const nextBtn = document.getElementById('nextBtn');
+const prevBtn = document.getElementById('prevBtn');
+
+let currentIndex = 0;
+const totalSlides = 4;
+
+function updateCarousel() {
+    if (!track) return;
+    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+    dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentIndex);
+    });
+}
+
+if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex + 1) % totalSlides;
+        updateCarousel();
+    });
+}
+
+if (prevBtn) {
+    prevBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+        updateCarousel();
+    });
+}
+
+function goToSlide(index) {
+    currentIndex = index;
+    updateCarousel();
+}
+
+// Troca automática a cada 5 segundos se o carrossel existir na página
+if (track) {
+    setInterval(() => {
+        currentIndex = (currentIndex + 1) % totalSlides;
+        updateCarousel();
+    }, 5000);
+}
+
+
+
+/* tamanho*/
+
+
+function irParaWhatsapp(tamanhoBolo, rendimentoBolo) {
+    var numeroWhatsapp = "5581988389358";
+
+    var mensagem = "Olá! Tenho interesse no bolo tamanho *" + tamanhoBolo + "* (" + rendimentoBolo + ").\n\n" +
+        "Sabores disponíveis: Chocolate, Ninho, Morango, Abacaxi, Limão, Maracujá, Bem casado, Brigadeiro gourmet, Bolo de noiva.\n" +
+        "Cobertura: Chantilly ou Pasta americana\n\n" +
+        "--- DADOS DO PEDIDO ---\n" +
+        "Nome do cliente: \n" +
+        "Data de entrega: \n" +
+        "Horário da entrega: \n" +
+        "Forma de pagamento: \n" +
+        "Sabor do bolo: \n" +
+        "Adicionais desejados: ";
+
+    var url = "https://api.whatsapp.com/send?phone=" + numeroWhatsapp + "&text=" + encodeURIComponent(mensagem);
+    window.open(url, "_blank");
+}
+
+
+
+
+
+
+// sabores 
+
+
+function escolherSabor(nomeSabor) {
+    var numeroWhatsapp = "5581988389358";
+
+    var mensagem = "Olá! Gostaria de encomendar um bolo no sabor *" + nomeSabor + "*.\n\n" +
+        "Tamanhos disponíveis: P (10 fatias), M (20 fatias), G (30-35 fatias)\n" +
+        "Coberturas: Chantilly ou Pasta americana\n\n" +
+        "--- DADOS DO PEDIDO ---\n" +
+        "Tamanho desejado: \n" +
+        "Modelo/Foto de referência: \n" +
+        "Nome do cliente: \n" +
+        "Data de entrega: \n" +
+        "Horário da entrega: \n" +
+        "Forma de pagamento: ";
+
+    var url = "https://api.whatsapp.com/send?phone=" + numeroWhatsapp + "&text=" + encodeURIComponent(mensagem);
+    window.open(url, "_blank");
+}
+
+
     </script>
 </body>
 </html>
