@@ -578,59 +578,115 @@ nav a:hover {
         }
 
         /* DEGUSTAÇÃO / AGENDAMENTO */
-        .degustacao-section {
-            background: linear-gradient(rgba(44, 34, 30, 0.88), rgba(44, 34, 30, 0.88)), url('foto-bolo-1.jpg') center/cover;
-            color: white;
-            padding: 4rem 2rem;
-            border-radius: 20px;
-            margin: 4rem auto;
-        }
+       /* --- ESTILOS COM BACKGROUND MARROM DOURADO --- */
 
-        .degustacao-container {
-            max-width: 700px;
-            margin: 0 auto;
-            text-align: center;
-        }
+.degustacao-section {
+    /* Gradiente Marrom Dourado elegante */
+    background: linear-gradient(135deg, #3A2312 0%, #5C3A1E 50%, #2A170B 100%);
+    color: #FFFFFF; /* Texto branco para dar contraste */
+    padding: 3rem 1rem;
+    width: 100%;
+}
 
-        .degustacao-container h2 {
-            color: var(--gold-primary);
-            margin-bottom: 1rem;
-        }
+.degustacao-container {
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 0, 0.25); /* Fundo sutil escuro para destacar o form */
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.3); /* Borda leve tom ouro */
+}
 
-        .degustacao-container p {
-            margin-bottom: 2rem;
-            color: #ddd;
-        }
+.degustacao-container h2 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    color: #F3E5AB; /* Texto título tom creme/dourado claro */
+}
 
-        .form-group {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1rem;
-            margin-bottom: 1rem;
-            text-align: left;
-        }
+.degustacao-container p {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #E0E0E0;
+}
 
-        .form-group.full {
-            grid-template-columns: 1fr;
-        }
+/* Grid do Formulário */
+.form-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 colunas no desktop */
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
 
-        label {
-            display: block;
-            font-size: 0.85rem;
-            margin-bottom: 0.3rem;
-            color: var(--gold-light);
-        }
+.form-group.full {
+    grid-template-columns: 1fr;
+}
 
-        input, select {
-            width: 100%;
-            padding: 0.8rem;
-            border-radius: 8px;
-            border: 1px solid #555;
-            background: rgba(255, 255, 255, 0.95);
-            color: #000;
-            font-size: 0.95rem;
-        }
+/* Estilização dos Rótulos e Campos */
+.degustacao-container label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: bold;
+    color: #F3E5AB;
+}
 
+.degustacao-container input,
+.degustacao-container select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #7A5330;
+    border-radius: 6px;
+    box-sizing: border-box; /* Previne estouro da tela no celular */
+    font-size: 1rem;
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+/* Botão Dourado */
+.btn-gold {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #1A0D00;
+    background: linear-gradient(180deg, #F9E79F 0%, #D4AC0D 100%);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-gold:hover {
+    opacity: 0.95;
+    transform: translateY(-1px);
+}
+
+/* --- RESPONSIVIDADE PARA CELULAR (Telas de até 600px) --- */
+@media (max-width: 600px) {
+    .degustacao-section {
+        padding: 1.5rem 0.8rem;
+    }
+
+    .degustacao-container {
+        padding: 1.2rem; /* Reduz espaçamento interno no celular */
+    }
+
+    /* Empilha os campos verticalmente em 1 coluna */
+    .form-group {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+
+    .degustacao-container h2 {
+        font-size: 1.4rem;
+    }
+
+    .degustacao-container p {
+        font-size: 0.9rem;
+    }
+}
         /* LOCALIZAÇÃO E CONTATO */
         .info-section {
             display: grid;
@@ -1184,6 +1240,259 @@ footer {
     transition: transform 0.3s ease;
     font-size: 1.4rem;
 }
+
+
+/* aba do naked kac*/
+
+
+
+.catalog-details {
+    width: 100%;
+    border-bottom: 1px solid #e5ddcf;
+}
+
+/* TÍTULO DA ABA */
+.catalog-details summary {
+    list-style: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 0;
+
+    color: #9a761c;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    border-bottom: 2px solid #c39a36;
+}
+
+/* Remove seta padrão */
+.catalog-details summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Seta personalizada */
+.catalog-details summary::after {
+    content: "⌄";
+
+    font-size: 30px;
+    font-weight: normal;
+
+    color: #9a761c;
+
+    transition: transform 0.3s ease;
+}
+
+/* Seta quando aberto */
+.catalog-details[open] summary::after {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================
+   ÁREA DOS 4 BOLOS
+========================================= */
+
+.catalog-details .cake-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+    padding: 35px 0;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.catalog-details .cake-card {
+    background: #fffdf9;
+
+    border: 1px solid #eee5d8;
+
+    border-radius: 3px;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(80, 55, 30, 0.08);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.catalog-details .cake-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 22px rgba(80, 55, 30, 0.13);
+}
+
+
+/* =========================================
+   IMAGEM
+========================================= */
+
+.catalog-details .cake-img {
+    width: 100%;
+    height: 280px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* =========================================
+   INFORMAÇÕES
+========================================= */
+
+.catalog-details .cake-info {
+    padding: 20px;
+}
+
+
+/* TÍTULO DO BOLO */
+
+.catalog-details .cake-title {
+    margin: 0 0 10px;
+
+    color: #5b4030;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 21px;
+}
+
+
+/* DESCRIÇÃO */
+
+.catalog-details .cake-desc {
+    margin: 0;
+
+    color: #75675b;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+.catalog-details .cake-desc strong {
+    color: #9a761c;
+}
+
+
+/* =========================================
+   PREÇO + BOTÃO
+========================================= */
+
+.catalog-details .cake-bottom {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-top: 20px;
+}
+
+
+/* PREÇO */
+
+.catalog-details .cake-price {
+    color: #9a761c;
+
+    font-size: 16px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   BOTÃO WHATSAPP
+========================================= */
+
+.catalog-details .btn-whatsapp {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 10px 16px;
+
+    background: #9a761c;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    border-radius: 3px;
+
+    font-size: 14px;
+
+    transition: all 0.3s ease;
+}
+
+.catalog-details .btn-whatsapp:hover {
+    background: #7f6014;
+
+    transform: translateY(-1px);
+}
+
+.catalog-details .btn-whatsapp i {
+    font-size: 16px;
+}
+
+
+/* =========================================
+   CELULAR
+========================================= */
+
+@media (max-width: 768px) {
+
+    .catalog-details summary {
+        font-size: 23px;
+
+        padding: 20px 0;
+    }
+
+    .catalog-details summary::after {
+        font-size: 25px;
+    }
+
+    .catalog-details .cake-grid {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+        padding: 25px 0;
+    }
+
+    .catalog-details .cake-img {
+        height: 250px;
+    }
+}
+
+
+
+
+
+
+
+/*news */ 
+
+
     </style>
 
 
@@ -1491,7 +1800,76 @@ footer {
                 </div>
             </div>
 
+            <div class="catalog-grid">
+
+   
+   
         </div>
+
+ <!-- Bolo de Noiva Especial -->
+    <div class="cake-card">
+        <img src="NEWS1.jpeg"
+             alt="Bolo de Noiva Especial"
+             class="cake-img">
+
+        <div class="cake-info">
+            <h3 class="cake-title">Bolo de Noiva Especial</h3>
+
+            <p class="cake-desc">
+                Bolo de noiva com decoração delicada e acabamento sofisticado  100 R$.
+                <br>
+                <strong>Adicionais:</strong>
+                Topo de bolo, Flores comestíveis,
+                Flores artificiais, Glitter, Pérolas.
+            </p>
+
+            <div class="cake-bottom">
+                <span class="cake-price">Consultar</span>
+
+                <a href="#"
+                   onclick="comprarBolo(event, 'Bolo de Noiva Especial', 'Sob consulta')"
+                   class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Comprar
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bolo de Noiva Floral -->
+    <div class="cake-card">
+        <img src="NEWS2.jpeg"
+             alt="Bolo de Noiva Floral"
+             class="cake-img">
+
+        <div class="cake-info">
+            <h3 class="cake-title">Bolo de Noiva Floral</h3>
+
+            <p class="cake-desc">
+                Bolo de noiva decorado com detalhes florais,
+                ideal para ocasiões especiais, 100 R$.
+                <br>
+                <strong>Adicionais:</strong>
+                Topo de bolo, Flores comestíveis,
+                Flores artificiais, Glitter, Pérolas.
+            </p>
+
+            <div class="cake-bottom">
+                <span class="cake-price">Consultar</span>
+
+                <a href="#"
+                   onclick="comprarBolo(event, 'Bolo de Noiva Floral', 'Sob consulta')"
+                   class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Comprar
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div> <!-- ✅ só fecha aqui -->
+
+
+                  
+            </div>
     </details>
 
     <!-- CATEGORIA 2: TORTAS -->
@@ -1830,21 +2208,65 @@ footer {
         </div>
 
         <!-- Item 4: Mini Bolo Presenteável -->
+        
+</details>
+
+
+<!-- ================================================= -->
+<!-- MINI BOLO & CENTRO DE MESA -->
+<!-- ================================================= -->
+
+<details class="catalog-details">
+
+    <summary>NAKED CAKE</summary>
+
+    <div class="cake-grid">
+
+   
+
+
+        <!-- ITEM 1 -->
         <div class="cake-card">
-            <img src="jr.jpg" alt="Mini Bolo Presenteável" class="cake-img">
+
+            <img src="jr.jpg"
+                 alt="Naked Cake"
+                 class="cake-img">
+
             <div class="cake-info">
-                <h3 class="cake-title">Mini Bolo Presenteável</h3>
-                <p class="cake-desc">Ideal para lembrancinha ou mimo individual. Fazemos de acordo com o seu tema.<br><strong>Adicional:</strong> Embalagem especial e laço.</p>
+
+                <h3 class="cake-title">
+                    Naked Cake
+                </h3>
+
+                <p class="cake-desc">
+                    Ideal para lembrancinha ou mimo individual.
+                    Fazemos de acordo com o seu tema.<br>
+                    <strong>Adicional:</strong> Embalagem especial e laço.
+                </p>
+
                 <div class="cake-bottom">
-                    <span class="cake-price">Consulte valor</span>
-                    <a href="#" onclick="comprarBolo(event, 'Mini Bolo Presenteável', 'Sob consulta')" class="btn-whatsapp">
-                        <i class="fab fa-whatsapp"></i> Comprar
+
+                    <span class="cake-price">
+                        Consulte valor
+                    </span>
+
+                    <a href="#"
+                       onclick="comprarBolo(event, 'Naked Cake', 'Sob consulta')"
+                       class="btn-whatsapp">
+
+                        <i class="fab fa-whatsapp"></i>
+                        Comprar
+
                     </a>
+
                 </div>
+
             </div>
+
         </div>
 
     </div>
+
 </details>
 </main>
 
